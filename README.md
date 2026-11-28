@@ -22,7 +22,7 @@ podman run --rm --device nvidia.com/gpu=all docker.io/library/ubuntu:24.04 nvidi
 
 # install tty-copy
 ```
-curl -L -o /usr/local/bin/tty-copy https://github.com/jirutka/tty-copy/releases/download/v0.2.2/tty-copy.x86_64-linux \&&
+curl -L -o /usr/local/bin/tty-copy https://github.com/jirutka/tty-copy/releases/download/v0.2.2/tty-copy.x86_64-linux &&\
 chmod +x /usr/local/bin/tty-copy
 ```
 
@@ -75,16 +75,17 @@ git clone https://github.com/3cnf-f/tmp_nvim.git ~/.config/
 ##shit to add to .bashrc / bashaliases
 ##move .tmux.conf,  install tpm
 ```bash
+
 cat ~/.config/addto_bashrc >>~/.bashrc &&\
 cat ~/.config/.bash_aliases >>~/.bash_aliases &&\
 cat ~/.config/addto_inputrc >>~/.inputrc &&\
 mkdir ~/.ssh &&\
 cat ~/.config/addto_ssh_config >>~/.ssh/config &&\
-source ~/.bashrc &&\
 mkdir -p ~/.ipython/profile_default/startup/ &&\
 cp ~/.config/panes_ipython_dump.py ~/.ipython/profile_default/startup/ &&\
 cp ~/.config/f_phone_jump.py ~/ &&\
 cp ~/.config/phone_jump_clip.sh ~/
+source ~/.bashrc &&\
 
 ```
 ## install herdr
@@ -100,9 +101,9 @@ herdr plugin install cloudmanic/herdr-plus
 ## copy config for  herdr and plugins
 
 ```
-cp ~/.config/herdr_stuff/config.toml ~/.config/herdr/ &&\
-rm ~/.config/herdr/plugins/config/cloudmanic.herdr-plus/projects/* &&\ 
-cp ~/.config/herdr_stuff/herdr-plus/* ~/.config/herdr/plugins/config/cloudmanic.herdr-plus/projects/ &&\
+cp ~/.config/herdr_stuff/config.toml ~/.config/herdr/ 
+mkdir -p ~/.config/herdr/plugins/config/cloudmanic.herdr-plus/projects
+cp ~/.config/herdr_stuff/herdr-plus/* ~/.config/herdr/plugins/config/cloudmanic.herdr-plus/projects/ 
 ```
 
 
@@ -120,17 +121,14 @@ apt install -y python3-pip python3-venv pipx python3-ipython
 
 ```bash
 git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf &&\
-~/.fzf/install --all
+~/.fzf/instll --all
 ```
 
 ## create ssh key for git
 ```bash
+apt install -y openssh-client
 ssh-keygen -t ed25519 -f ~/.ssh/git_ed25519 
 ```
-## open the following for setup
-http://github.com/3cnf-f/priv_dots
-
-
 
 
 
