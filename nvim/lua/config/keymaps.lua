@@ -1,4 +1,5 @@
 vim.keymap.set("n","-","<cmd>Oil --float<CR>",{desc="Open parent directory in Oil"})
+
 vim.keymap.set("n", "<leader>tr", ":ToggleRelativeNumber<CR>", { silent = true })
 vim.keymap.set("n", "zä", ":FoldFunctions<CR>", { silent = true })
 
@@ -107,16 +108,6 @@ end, { desc = "Peek Definition" })
 -- cmp keymaps  
 -- vim.keymap.set("i", "<A-Space>", function() cmp.complete() end, { expr = true, silent = true })
 
-local neocodeium = require("neocodeium")
-
-vim.keymap.set("i", "<A-l>", neocodeium.accept)
-vim.keymap.set("i", "<A-j>", function() require("neocodeium").cycle_or_complete() end)
-vim.keymap.set("i", "<A-k>", function() require("neocodeium").cycle_or_complete(-1) end)
-vim.keymap.set("i", "<A-h>", neocodeium.clear)
-vim.keymap.set("i", "<A-c>", neocodeium.cycle_or_complete)
-vim.keymap.set("i", "<A-ö>", neocodeium.accept_word, { desc = "AI: Accept Word" })
-vim.keymap.set("i", "<A-o>", neocodeium.accept_word, { desc = "AI: Accept Word" })
-vim.keymap.set("i", "<A-p>", neocodeium.accept_line, { desc = "AI: Accept Line" })
 
 -- ============================================================================
 -- "DANK" CLIPBOARD OPERATOR (Alt-y)
