@@ -16,9 +16,11 @@ podman run -it \
 ```
 podman run --rm --device nvidia.com/gpu=all docker.io/library/ubuntu:24.04 nvidia-smi
 ```
-
-
-
+# install hdmxt
+```
+git clone https://github.com/3cnf-f/hdmxt.git ~/.hdmxt
+~/.hdmxt/scripts/install.sh --deps --plugin
+```
 
 # install tty-copy
 ```
