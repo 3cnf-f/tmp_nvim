@@ -30,7 +30,7 @@ chmod +x /usr/local/bin/tty-copy
 
 
 ```bash
-apt update && apt upgrade -y &&apt install -y --no-install-recommends build-essential nano git curl wget xz-utils zstd unzip iproute2 pipx sudo fd-find ripgrep
+apt update && apt upgrade -y &&apt install -y --no-install-recommends build-essential nano git curl wget xz-utils zstd unzip iproute2 pipx sudo fd-find ripgrep procps
 
 ```
 
