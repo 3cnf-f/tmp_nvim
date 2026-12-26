@@ -123,7 +123,7 @@ apt install -y python3-pip python3-venv pipx python3-ipython
 
 ```bash
 git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf &&\
-~/.fzf/instll --all
+~/.fzf/install --all
 ```
 
 ## create ssh key for git
